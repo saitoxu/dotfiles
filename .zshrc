@@ -24,7 +24,7 @@ if [ -r "${HOME}/.zshrc.local" ]; then
 fi
 
 # iTerm2で新しいタブを開いたらZellijを起動する（Zellijの中では起動しない）
-if [[ -z "$ZELLIJ" && "$TERM_PROGRAM" == "iTerm.app" ]]; then
+if [[ -z "$ZELLIJ" && "$TERM_PROGRAM" == "iTerm.app" ]] && (( $+commands[zellij] )); then
   exec zellij
 fi
 
