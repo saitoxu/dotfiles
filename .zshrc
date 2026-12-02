@@ -23,4 +23,9 @@ if [ -r "${HOME}/.zshrc.local" ]; then
   source "${HOME}/.zshrc.local"
 fi
 
+# iTerm2で新しいタブを開いたらZellijを起動する（Zellijの中では起動しない）
+if [[ -z "$ZELLIJ" && "$TERM_PROGRAM" == "iTerm.app" ]]; then
+  exec zellij
+fi
+
 # vim: set ft=sh :
