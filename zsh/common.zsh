@@ -96,6 +96,9 @@ export PATH=$PATH:$HOME/.ngrok/bin
 # AWS
 export AWS_DEFAULT_REGION=ap-northeast-1
 
+# fzf
+export FZF_DEFAULT_COMMAND='rg --files --hidden -g "!.git"'
+
 # MySQL Client
 export PATH="/opt/homebrew/opt/mysql-client/bin:$PATH"
 
